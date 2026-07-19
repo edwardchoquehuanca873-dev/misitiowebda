@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | DESIGN.COM</title>
+    <link rel="icon" href="img/favicon.png?v=5">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+   
+        <nav class="navbar navbar-expand-lg bg-primary sticky-top" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    DESIGN.COM
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">
+                                Nosotros
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tienda.html">
+                                Tienda
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">
+                                Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">
+                                Más
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item active" href="blog.html">
+                                        Blog
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="noticias.html">
+                                        Noticias
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    
+
+    <main class="container py-5">
+        <section class="text-center mb-5">
+            <h1 class="fw-bold">
+                Nuestro Blog de Tecnología
+            </h1>
+            <p class="lead">
+                Artículos sobre diseño web, desarrollo y las últimas tendencias en Bootstrap.
+            </p>
+        </section>
+
+        <div class="row">
+
+            <section class="col-lg-8">
+                <h3 class="mb-4">
+                    Últimas Entradas
+                </h3>
+
+                <article class="blog-post mb-4">
+                    <div class="row align-items-center">
+                  
+                        <div class="col-md-4">
+                            <img src="img/bootstrao.jpg" class="img-fluid blog-img" alt="Bootstrap">
+                        </div>
+                
+                        <div class="col-md-8">
+                            <h4 class="blog-title">
+                                Dominando el Grid System de Bootstrap 5
+                            </h4>
+                            <p class="blog-text">
+                                Una guía completa para entender cómo funciona la cuadrícula responsive y por qué es fundamental para el diseño mobile-first.
+                            </p>
+                            <p class="blog-date">
+                                <i class="bi bi-calendar3"></i>
+                                Publicado el 15 de Octubre, 2024
+                            </p>
+                            <a href="#" class="btn btn-primary">
+                                Leer Artículo Completo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="row align-items-center">
+
+                        <div class="col-md-4">
+                            <img src="img/bootstrap2.webp" class="img-fluid blog-img" alt="Bootstrap">
+                        </div>
+     
+                        <div class="col-md-8">
+                            <h4 class="blog-title">
+                                10 Clases de Utilidad que Debes Conocer
+                            </h4>
+                            <p class="blog-text">
+                                Aprende a acelerar tu flujo de trabajo con las clases de utilidad de margen, padding, color y tipografía.
+                            </p>
+                            <p class="blog-date">
+                                <i class="bi bi-calendar3"></i>
+                                Publicado el 1 de Noviembre, 2024
+                            </p>
+                            <a href="#" class="btn btn-outline-primary">
+                                Leer Artículo Completo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <aside class="col-lg-4">
+        
+                <section class="blog-box mb-4">
+                    <h4 style=>
+                        Categorías Populares
+                    </h4>
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Desarrollo Front-end
+                            <span class="badge bg-primary rounded-pill">
+                                14
+                            </span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Diseño UX/UI
+                            <span class="badge bg-primary rounded-pill">
+                                8
+                            </span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Frameworks CSS
+                            <span class="badge bg-primary rounded-pill">
+                                21
+                            </span>
+                        </li>
+                    </ul>
+                </section>
+
+                
+                <section class="blog-box">
+                    <h4>
+                        Sobre Nosotros
+                    </h4>
+                    <p>
+                        Somos un equipo dedicado a compartir artículos, tutoriales y
+                        recursos sobre desarrollo web moderno, Bootstrap y diseño
+                        responsive para estudiantes y desarrolladores.
+                    </p>
+                </section>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-4 text-center text-md-start">
+                    <p class="mb-0">
+                        Curso de Diseño y Desarrollo Web
+                    </p>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <p class="mb-0">
+                        Evaluación Integral ISIL © 2026-I
+                    </p>
+                </div>
+                
+                <div class="col-md-4 text-center text-md-end">
+                    <span class="me-3">
+                        <i class="bi bi-instagram"></i>
+                    </span>
+                    <span class="me-3">
+                        <i class="bi bi-youtube"></i>
+                    </span>
+                    <span>
+                        <i class="bi bi-tiktok"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

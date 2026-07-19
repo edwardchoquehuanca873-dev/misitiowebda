@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | DESIGN.COM</title>
+    <link rel="icon" href="img/favicon.png?v=5">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                DESIGN.COM
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                            Más
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="blog.html">Blog</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="noticias.html">Noticias</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h2 class="mb-4">Nuestros Productos</h2>
+
+        <ul class="nav nav-tabs" id="productosTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="ropa-tab" data-bs-toggle="tab" data-bs-target="#ropa" type="button">
+                    Ropa
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link"
+                 id="tecnologia-tab" 
+                 data-bs-toggle="tab" 
+                 data-bs-target="#tecnologia" type="button">
+                    Tecnología <span class="badge bg-warning text-dark ms-1">Novedad</span>
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content pt-4">
+
+            <div class="tab-pane fade show active" id="ropa">
+                <h4 class="mb-4">Categoría Ropa</h4>
+                <div class="row">
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/peru.webp" class="card-img-top" alt="Camiseta Hombre">
+                            <div class="card-body text-center">
+                                <span class="badge bg-danger mb-2">Oferta -20%</span>
+                                <h5 class="card-title">Camiseta Hombre</h5>
+                                <p class="card-text">
+                                    Camiseta de algodón 100%, ideal para uso diario. Disponible en varios colores y tallas.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <button type="button"
+                                     class="btn btn-primary btn-sm" 
+                                     data-bs-toggle="tooltip" 
+                                     data-bs-placement="bottom" title="Tallas: S - M - L - XL">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm">
+                                        <i class="bi bi-truck"></i> Envío?
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/blusa.avif" class="card-img-top" alt="Camiseta Mujer">
+                            <div class="card-body text-center">
+                                <span class="badge bg-danger mb-2">Oferta -15%</span>
+                                <h5 class="card-title">Camiseta Mujer</h5>
+                                <p class="card-text">
+                                    Camiseta confeccionada en algodón de alta calidad. Cómoda, ligera y perfecta para cualquier ocasión.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <button type="button"
+                                     class="btn btn-primary btn-sm" 
+                                     data-bs-toggle="tooltip" 
+                                     data-bs-placement="bottom" title="Tallas: S - M - L">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm">
+                                        <i class="bi bi-truck"></i> Envío?
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/toy story.jpg" class="card-img-top" alt="Camiseta Niño">
+                            <div class="card-body text-center">
+                                <span class="badge bg-danger mb-2">Oferta -10%</span>
+                                <h5 class="card-title">Camiseta Niño</h5>
+                                <p class="card-text">
+                                    Camiseta de algodón suave y resistente. Ideal para el uso diario con máxima comodidad.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <button type="button"
+                                     class="btn btn-primary 
+                                     btn-sm" data-bs-toggle="tooltip" 
+                                     data-bs-placement="bottom" title="Tallas: XS - S - M">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm">
+                                        <i class="bi bi-truck"></i> Envío?
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="tecnologia">
+                <h4 class="mb-4">Categoría Tecnología</h4>
+                <div class="row">
+
+                    <!-- LAPTOP 1: HP -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/hp.webp" class="card-img-top" alt="Laptop HP">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop HP</h5>
+                                <p class="card-text">
+                                    Laptop ideal para oficina, clases virtuales y trabajos universitarios.
+                                </p>
+                                <button type="button"
+                                 class="btn btn-success mx-auto" 
+                                 data-bs-toggle="popover" 
+                                 data-bs-trigger="click" 
+                                 data-bs-placement="top" 
+                                 title="Especificaciones" data-bs-content="Intel Core i7 • 16 GB RAM • SSD 512 GB">
+                                    Ver especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/lenovo.avif" class="card-img-top" alt="Laptop Lenovo">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop Lenovo</h5>
+                                <p class="card-text">
+                                    Excelente opción para programación, diseño y productividad.
+                                </p>
+                                <button type="button"
+                                 class="btn btn-success
+                                  mx-auto" data-bs-toggle="popover"
+                                  data-bs-trigger="click"
+                                  data-bs-placement="top"
+                                  title="Especificaciones" data-bs-content="AMD Ryzen 7 • 16 GB RAM • SSD 1 TB">
+                                    Ver especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm">
+                            <img src="img/asus.webp" class="card-img-top" alt="MacBook Pro">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop Asus</h5>
+                                <p class="card-text">
+                                    Ideal para edición de video, desarrollo de software y diseño gráfico.
+                                </p>
+                                <button type="button"
+                                 class="btn btn-success mx-auto" 
+                                 data-bs-toggle="popover" 
+                                 data-bs-trigger="click" 
+                                 data-bs-placement="top" 
+                                 title="Especificaciones" data-bs-content="Intel Core 7 • 18 GB RAM • SSD 512 GB">
+                                    Ver especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white mt-5 py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    Curso de Diseño y Desarrollo Web
+                </div>
+                <div class="col-md-4 text-center">
+                    Evaluación Integral ISIL © 2026-I
+                </div>
+                <div class="col-md-4 text-end">
+                    <i class="bi bi-instagram me-3"></i>
+                    <i class="bi bi-youtube me-3"></i>
+                    <i class="bi bi-tiktok"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltipTriggerList.forEach(function (element) {
+            new bootstrap.Tooltip(element);
+        });
+    </script>
+
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+        popoverTriggerList.forEach(function (element) {
+            new bootstrap.Popover(element);
+        });
+    </script>
+
+</body>
+
+</html>
